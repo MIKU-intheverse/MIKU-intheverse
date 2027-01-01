@@ -2,8 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:14275f&height=220&section=header&text=Mihika%20Chawda&fontSize=56&fontColor=f3f1ec&fontAlignY=36&desc=Developer%20%E2%80%A2%20Problem%20Solver%20%E2%80%A2%20AI%20Undergrad&descSize=18&descAlignY=58" width="100%" alt="Mihika Chawda, Developer, problem solver, AI undergrad" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=28&duration=2800&pause=900&color=9FB4F5&center=true&vCenter=true&width=600&lines=
-I+love+diving+under+the+hood+of+complex+backend+systems+and+figuring+out+how+things+work;C%2B%2B+%7C+Python+%7C+TypeScript;Exploring+blockchain+and+cybersecurity" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=25&duration=2800&pause=900&color=9FB4F5&center=true&vCenter=true&width=1000&lines=I+love+diving+under+the+hood+of+complex+backend+systems+and+figuring+out+how+things+work;C%2B%2B+%7C+Python+%7C+TypeScript;Exploring+blockchain+and+cybersecurity" alt="Typing introduction" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0e1c4a?style=for-the-badge)](https://www.linkedin.com/in/mihika-chawda-909352315/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-0e1c4a?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/LumosHogwarts/)
