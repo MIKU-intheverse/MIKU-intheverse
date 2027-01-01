@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:14275f&height=220&section=header&text=Mihika%20Chawda&fontSize=56&fontColor=f3f1ec&fontAlignY=36&desc=Backend%20Developer%20%E2%80%A2%20Problem%20Solver%20%E2%80%A2%20AI%20Undergrad&descSize=18&descAlignY=58" width="100%" alt="Mihika Chawda, backend developer, problem solver, AI undergrad" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:14275f&height=220&section=header&text=Mihika%20Chawda&fontSize=56&fontColor=f3f1ec&fontAlignY=36&desc=Backend%20Developer%20%E2%80%A2%20Problem%20Solver%20%E2%80%A2%20AI%20Undergrad&descSize=18&descAlignY=58" width="100%" alt="Mihika Chawda, Developer, problem solver, AI undergrad" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=28&duration=2800&pause=900&color=9FB4F5&center=true&vCenter=true&width=600&lines=I+build+systems+that+stay+correct+under+load;C%2B%2B+%7C+Python+%7C+TypeScript;Exploring+blockchain+and+cybersecurity" alt="Typing introduction" />
 
@@ -17,10 +17,13 @@
 
 ## Hi 👋 I’m Mihika
 
-- 🔭 I build backend systems where nothing should go wrong twice
-- 🌱 Exploring blockchain and cybersecurity
-- 🧑‍🏫 I mentor first-year students in DSA
-- 🤝 Open to internships and interesting collaborations
+-🔭 Usually turning caffeine and random ideas into lines of code.
+
+-🌱 Currently falling down rabbit holes of AI, blockchain & cybersecurity.
+
+-🧑‍🏫 Helping juniors survive DSA, one problem at a time.
+
+-🐛 Collecting bugs, fixing them, and occasionally creating new ones.
 
 ## Featured work
 
